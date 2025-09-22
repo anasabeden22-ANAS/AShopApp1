@@ -1,0 +1,377 @@
+﻿<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بطاقات أفقية</title>
+
+    <link href="Lip/bootstrap-5.3.7-dist/css/bootstrap.css" rel="stylesheet" />
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #f0f0f0;
+            margin: 300px;
+        }
+
+        .carousel {
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .card-container {
+            display: flex;
+            overflow-x: hidden; /* يمنع التمرير اليدوي */
+            scroll-behavior: smooth; /* حركة سلسة عند التمرير */
+            width: 100%;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .card1 {
+            min-width: 300px;
+        }
+
+        /* لإخفاء شريط التمرير */
+        .card-container::-webkit-scrollbar {
+            display: none; /* لإخفاء شريط التمرير في متصفحات ويب كيت */
+        }
+
+        .btn-add {
+            /*background: linear-gradient(135deg, #007bff, #0056b3);*/
+            background: linear-gradient(135deg, #fb5e0326, #f753002d);
+            border: none;
+            color: #717173;
+            height: 35px;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 10px #9a2d2d79;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+         
+        }
+
+        .btn-add:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgb(136, 30, 30);
+            color: #881e1e;
+        }
+    
+
+    </style>
+
+</head>
+<body>
+
+    <div class="container-fluid px-0 ">
+
+
+
+
+        <button type="button" class="btn btn-primary">Show live alert</button>
+
+
+
+        <div class="card  position-relative " style="width: 18rem;">
+            <img src="/Img/farhatC.jpg" class="card-img-top" alt="...">
+            <div class="card-body text-center">
+                <h5 class="card-title text-end">Card title</h5>
+                <p class="card-text text-end    ">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                <a href="#" class=" btn btn-add  " id="liveAlertBtn"><i class="bi bi-bag-plus me-2"></i>اضافه للسلة </a>
+            </div>
+
+            <div id="liveAlertPlaceholder" class="position-absolute w-50 text-end z-5 "></div>
+
+
+
+            <button class="rounded-pill btn btn-outline-secondary position-absolute top-0 start-50 translate-middle-x   " style="margin-left:110px;margin-top:10px;"> <i class="bi bi-bookmark"></i> </button>
+            <button class="rounded-pill btn btn-outline-secondary position-absolute top-0 start-50 translate-middle-x   " style="margin-left:60px;margin-top:10px;"> <i class="bi bi-heart"></i> </button>
+
+        </div>
+        <!------------------------------------------------------------------------------->
+
+
+        <div class="card-container gap-5 pt-5 mt-5" id="cardContainer">
+
+
+            <div class="card1 border-3 rounded-top-pill p-1 shadow-lg text-center" style="border-color: #881e1e7f; width: 20rem;">
+                <div id="carousel1" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded-top-circle">
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box1.jpg" class="d-block w-100 " alt="Chocolate 1">
+                        </div>
+                        <div class="carousel-item active" data-bs-interval="2000">
+                            <img src="/Img/box2.jpg" class="d-block w-100" alt="Chocolate 2">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box3.jpg" class="d-block w-100" alt="Chocolate 3">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carousel1" role="button" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#carousel1" role="button" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <div class="card-body ">
+                    <h5 class="card-title ">farhat Chocolate Boxs</h5>
+                    <p class="card-text ">بوكسات فرحات الفاخره</p>
+                    <a href="#" class="btn btn-secondary w-100">Explore Now</a>
+                </div>
+            </div>
+            <!--------------------------------------------------->
+            <div class="card1 border-3 rounded-top-pill p-1 shadow-lg text-center" style="border-color: #881e1e7f; width: 20rem;">
+                <div id="carousel2" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded-top-circle">
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box1.jpg" class="d-block w-100 " alt="Chocolate 1">
+                        </div>
+                        <div class="carousel-item active" data-bs-interval="2000">
+                            <img src="/Img/box2.jpg" class="d-block w-100" alt="Chocolate 2">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box3.jpg" class="d-block w-100" alt="Chocolate 3">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carousel2" role="button" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#carousel2" role="button" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <div class="card-body ">
+                    <h5 class="card-title ">farhat Chocolate Boxs</h5>
+                    <p class="card-text ">بوكسات فرحات الفاخره</p>
+                    <a href="#" class="btn btn-secondary w-100">Explore Now</a>
+                </div>
+            </div>
+            <!--------------------------------------------------->
+            <div class="card1 border-3 rounded-top-pill p-1 shadow-lg text-center" style="border-color: #881e1e7f; width: 20rem;">
+                <div id="carousel3" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded-top-circle">
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box1.jpg" class="d-block w-100 " alt="Chocolate 1">
+                        </div>
+                        <div class="carousel-item active" data-bs-interval="2000">
+                            <img src="/Img/box2.jpg" class="d-block w-100" alt="Chocolate 2">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box3.jpg" class="d-block w-100" alt="Chocolate 3">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carousel3" role="button" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#carousel3" role="button" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <div class="card-body ">
+                    <h5 class="card-title ">farhat Chocolate Boxs</h5>
+                    <p class="card-text ">بوكسات فرحات الفاخره</p>
+                    <a href="#" class="btn btn-secondary w-100">Explore Now</a>
+                </div>
+            </div>
+            <!--------------------------------------------------->
+            <div class="card1 border-3 rounded-top-pill p-1 shadow-lg text-center" style="border-color: #881e1e7f; width: 20rem;">
+                <div id="carousel3" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded-top-circle">
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box1.jpg" class="d-block w-100 " alt="Chocolate 1">
+                        </div>
+                        <div class="carousel-item active" data-bs-interval="2000">
+                            <img src="/Img/box2.jpg" class="d-block w-100" alt="Chocolate 2">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box3.jpg" class="d-block w-100" alt="Chocolate 3">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carousel3" role="button" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#carousel3" role="button" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <div class="card-body ">
+                    <h5 class="card-title ">farhat Chocolate Boxs</h5>
+                    <p class="card-text ">بوكسات فرحات الفاخره</p>
+                    <a href="#" class="btn btn-secondary w-100">Explore Now</a>
+                </div>
+            </div>
+            <!--------------------------------------------------->
+            <div class="card1 border-3 rounded-top-pill p-1 shadow-lg text-center" style="border-color: #881e1e7f; width: 20rem;">
+                <div id="carousel3" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded-top-circle">
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box1.jpg" class="d-block w-100 " alt="Chocolate 1">
+                        </div>
+                        <div class="carousel-item active" data-bs-interval="2000">
+                            <img src="/Img/box2.jpg" class="d-block w-100" alt="Chocolate 2">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box3.jpg" class="d-block w-100" alt="Chocolate 3">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carousel3" role="button" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#carousel3" role="button" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <div class="card-body ">
+                    <h5 class="card-title ">farhat Chocolate Boxs</h5>
+                    <p class="card-text ">بوكسات فرحات الفاخره</p>
+                    <a href="#" class="btn btn-secondary w-100">Explore Now</a>
+                </div>
+            </div>
+            <!--------------------------------------------------->
+            <div class="card1 border-3 rounded-top-pill p-1 shadow-lg text-center" style="border-color: #881e1e7f; width: 20rem;">
+                <div id="carousel3" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded-top-circle">
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box1.jpg" class="d-block w-100 " alt="Chocolate 1">
+                        </div>
+                        <div class="carousel-item active" data-bs-interval="2000">
+                            <img src="/Img/box2.jpg" class="d-block w-100" alt="Chocolate 2">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box3.jpg" class="d-block w-100" alt="Chocolate 3">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carousel3" role="button" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#carousel3" role="button" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <div class="card-body ">
+                    <h5 class="card-title ">farhat Chocolate Boxs</h5>
+                    <p class="card-text ">بوكسات فرحات الفاخره</p>
+                    <a href="#" class="btn btn-secondary w-100">Explore Now</a>
+                </div>
+            </div>
+            <!--------------------------------------------------->
+            <div class="card1 border-3 rounded-top-pill p-1 shadow-lg text-center" style="border-color: #881e1e7f; width: 20rem;">
+                <div id="carousel3" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded-top-circle">
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box1.jpg" class="d-block w-100 " alt="Chocolate 1">
+                        </div>
+                        <div class="carousel-item active" data-bs-interval="2000">
+                            <img src="/Img/box2.jpg" class="d-block w-100" alt="Chocolate 2">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box3.jpg" class="d-block w-100" alt="Chocolate 3">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carousel3" role="button" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#carousel3" role="button" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <div class="card-body ">
+                    <h5 class="card-title ">farhat Chocolate Boxs</h5>
+                    <p class="card-text ">بوكسات فرحات الفاخره</p>
+                    <a href="#" class="btn btn-secondary w-100">Explore Now</a>
+                </div>
+            </div>
+            <!--------------------------------------------------->
+            <div class="card1 border-3 rounded-top-pill p-1 shadow-lg text-center" style="border-color: #881e1e7f; width: 20rem;">
+                <div id="carousel3" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded-top-circle">
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box1.jpg" class="d-block w-100 " alt="Chocolate 1">
+                        </div>
+                        <div class="carousel-item active" data-bs-interval="2000">
+                            <img src="/Img/box2.jpg" class="d-block w-100" alt="Chocolate 2">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box3.jpg" class="d-block w-100" alt="Chocolate 3">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carousel3" role="button" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#carousel3" role="button" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <div class="card-body ">
+                    <h5 class="card-title ">farhat Chocolate Boxs</h5>
+                    <p class="card-text ">بوكسات فرحات الفاخره</p>
+                    <a href="#" class="btn btn-secondary w-100">Explore Now</a>
+                </div>
+            </div>
+            <!--------------------------------------------------->
+            <div class="card1 border-3 rounded-top-pill p-1 shadow-lg text-center" style="border-color: #881e1e7f; width: 20rem;">
+                <div id="carousel3" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded-top-circle">
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box1.jpg" class="d-block w-100 " alt="Chocolate 1">
+                        </div>
+                        <div class="carousel-item active" data-bs-interval="2000">
+                            <img src="/Img/box2.jpg" class="d-block w-100" alt="Chocolate 2">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box3.jpg" class="d-block w-100" alt="Chocolate 3">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carousel3" role="button" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#carousel3" role="button" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <div class="card-body ">
+                    <h5 class="card-title ">farhat Chocolate Boxs</h5>
+                    <p class="card-text ">بوكسات فرحات الفاخره</p>
+                    <a href="#" class="btn btn-secondary w-100">Explore Now</a>
+                </div>
+            </div>
+            <!--------------------------------------------------->
+        </div>
+        <!--------------------------------------------------->
+
+
+
+
+
+
+    </div>
+
+
+    <script>
+        const cardContainer = document.getElementById('cardContainer');
+
+        // تحريك المحتوى تلقائيًا
+        setInterval(() => {
+            cardContainer.scrollBy({
+                top: 0,
+                left: 1, // مقدار التمرير لليمين
+                behavior: 'smooth'
+            });
+        }, 3); // كل 3 ثواني
+
+
+    </script>
+
+
+    <script src="JavaScript/JavaScript.js"></script>
+    <script src="Lip/bootstrap-5.3.7-dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

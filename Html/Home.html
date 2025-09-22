@@ -1,0 +1,904 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+    <!-- Bootstrap CSS -->
+    <link href="../Lip/bootstrap-5.3.7-dist/css/bootstrap.css" rel="stylesheet" />
+    <!---------- StyleSheet.CSS ------------->
+    <link href="../css/StyleSheet.css" rel="stylesheet" />
+    <!--------------------------------------->
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Pacifico&display=swap" rel="stylesheet">
+    <title></title>
+
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+
+    <!-- Bootstrap fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playpen+Sans+Arabic:wght@100..800&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Pacifico&display=swap" rel="stylesheet">
+    <!---------------------->
+
+
+<!--تثبيت الفوتر-->
+        <style>
+        body {
+            height: 100%;
+            margin: 0;
+        }
+
+    
+
+        footer {
+            margin-top: auto; /* يجلب الفوتر إلى الأسفل */
+        }
+    </style>
+</head>
+<body class=" mx-0 flex-column min-vh-100 ">
+
+
+    <!------------------------------------------------------------------------------------------------------------->
+    <!--------------------------------- Navbar -------------------------------------------------->
+
+    <nav class="navbar fixed-top border-bottom border-danger border-opacity-50 " style=" border-bottom-color: #881e1eff;">
+        <div class="container-fluid ">
+
+            <div class="">
+                <a class="navbar-brand d-flex" href="/Html/Home.html">
+
+                    <div class=" fade-in-card3 fade-in-card1-js">
+                        <img id="Farhat-icon" src="../Img/Fout.png" style=" animation: scale 2s ease-in-out infinite;">
+
+                    </div>
+                    <div class=" fade-in-card3 fade-in-card1-js">
+                        <i id="F-logo" class="ms-2  " style="color: #881e1eff; font-family: 'Dancing Script';  ">Farhat chocolate</i>
+
+                    </div>
+
+
+                </a>
+            </div>
+
+            <div id="Search" class=" ">
+                <form class="d-flex " role="search">
+                    <input class="form-control me-2" style="font-family: 'Playpen Sans Arabic', cursive;" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn " style="color: #881e1e; font-family: 'Playpen Sans Arabic', cursive;" type="submit">Search</button>
+                </form>
+            </div>
+
+
+
+
+
+            <!------------------------------------------>
+
+
+
+
+
+
+            <div class="  ">
+                <button class="btn  offcanvas-btn d-flex gap-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasMenu" aria-controls="offcanvasMenu">
+                    <i class=" nav-item bi bi-list"></i>
+                    <p class=" fs-5 nav-item d-none d-sm-block" style=""> القائمة </p>
+                </button>
+            </div>
+
+
+
+        </div>
+
+
+    </nav>
+    <!------------------------------------------------------------------------------------------------------------->
+
+
+    <div class="container-fluid mx-0 pt-5 mt-2 px-0 flex-grow-1">
+
+
+        <button onclick="goToTop()" id="upButton"><i class="bi bi-arrow-up-short"></i></button>
+        <!-------------------------------- body ------------------------------------------------->
+        <!-------------------------------- Offcanvas ------------------------------------------------->
+        <!-- Offcanvas -->
+        <div class="offcanvas offcanvas-end " tabindex="-1" id="offcanvasMenu" aria-labelledby="offcanvasMenuLabel">
+            <div class="offcanvas-header d-flex align-items-center  justify-content-center ">
+                <h5 class="offcanvas-title" id="offcanvasMenuLabel">
+                    <a class="navbar-brand " href="/Html/mainPage.html">
+
+
+                        <img class="fade-in-card1 fade-in-card1-js" src="../Img/Fout.png" width="150" height="150">
+                        <!--<i class="ms-2  " style="color: #881e1eff; font-family: 'Dancing Script'; font-size:25px; ">Farhat chocolate</i>-->
+
+
+                    </a>
+                </h5>
+            </div>
+            <div class="offcanvas-body fade-in-card3 fade-in-card1-js p-0 pt-2" style="font-family: 'Playpen Sans Arabic', cursive;">
+                <!------- Dark Mood Button ---------->
+                <div class=" mt-3 d-flex justify-content-center align-items-center gap-5">
+                    <button id="toggle-theme" class=" " style=" background: none; border: none; cursor: pointer; ">
+                        <i class="bi bi-moon" id="moon-icon" style="font-size: 25px;"> </i>
+                    </button>
+                    <!-------------->
+                    <a href="/Html/helloFarhat.html">
+                        <i id="Nav-Icons" class="bi bi-person-circle  position-relative ">
+
+                            <span id="ico" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger  ">
+                                +99
+                                <span class="visually-hidden">unread messages</span>
+                            </span>
+                        </i>
+
+                    </a>
+                    <!--------------->
+                    <a class=" text-decoration-none" href="#">
+                        <i id="Nav-Icons" class="bi bi-cart   position-relative ">
+                            <span id="ico" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger ">
+                                2
+                                <span class="visually-hidden">unread messages</span>
+                            </span>
+                        </i>
+
+                    </a>
+                </div>
+                <div id="loading" class="text-center p-1 fs-6" style="display: none;">
+                    <div class="d-flex justify-content-center align-items-center" style="font-family: 'Playpen Sans Arabic', cursive;">
+                        تفعيل الوضع المظلم ...
+                    </div>
+                    <div class="mt-2 loading-line"></div>
+
+                </div>
+                <!----------------------------------->
+                <div class="offcanvas-menu-item">
+                    <a href="/Html/Home.html">
+                        <i class="bi bi-house-fill"></i>
+                        الرئيسية
+                    </a>
+                </div>
+                <!------------------------------------------------------------------------>
+                <div class="offcanvas-menu-item">
+                    <a href="/Html/Products.html">
+                        <i class="bi bi-box-seam"></i>
+                        منتجاتنا
+                    </a>
+                </div>
+                <!------------------------------------------------------------------------>
+                <div class="offcanvas-menu-item">
+                    <a href="#">
+                        <i class="bi bi-geo-alt-fill"></i>
+                        فروعنا
+                    </a>
+                </div>
+                <!------------------------------------------------------------------------>
+                <div class="offcanvas-menu-item">
+                    <a href="#">
+                        <i class="bi bi-info-circle-fill"></i>
+                        من نحن
+                    </a>
+                </div>
+                <!------------------------------------------------------------------------>
+                <div class="offcanvas-menu-item">
+                    <a href="https://www.facebook.com/farhatstores/">
+                        <i class="bi bi-telephone-fill"></i>
+                        اتصل بنا
+                    </a>
+                </div>
+                <!------------------------------------------------------------------------>
+                <div class="offcanvas-menu-item">
+                    <a href="#">
+                        <i class="bi bi-cart-fill"></i>
+                        سلة المشتريات
+                    </a>
+                </div>
+                <!------------------------------------------------------------------------>
+                <div class="offcanvas-menu-item">
+                    <a href="/Html/Index.html">
+                        <i class="bi bi-person-circle"></i>
+                        حسابي
+                    </a>
+                </div>
+                <!------------------------------------------------------------------------>
+                <div class="offcanvas-menu-item">
+                    <a href="/Html/Index.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="30px" viewBox="0 -960 960 960" width="30px" fill="#000000"><path d="M186.67-120q-27 0-46.84-19.83Q120-159.67 120-186.67v-586.66q0-27 19.83-46.84Q159.67-840 186.67-840h292.66v66.67H186.67v586.66h292.66V-120H186.67Zm470.66-176.67-47-48 102-102H360v-66.66h351l-102-102 47-48 184 184-182.67 182.66Z" /></svg>
+                        تسجيل خروج
+                    </a>
+                </div>
+                <!------------------------------------------------------------------------>
+
+
+            </div>
+        </div>
+        <!------------------------------------------------------------------------>
+        <!-- img col -->
+        <div class="row mx-0 py-4 dark-m-color  mt-1 d-flex justify-content-center align-items-center " style="">
+
+            <div class="col fade-in-card1 fade-in-card1-js d-block d-md-none  gap-2 h-25 mt-5 mx-1 text-center d-flex align-items-center" style=" font-family: 'Playpen Sans Arabic' , cursive;">
+
+
+                <div class="">
+                    <b class="" style="font-size:19px;">حمل تطبيق فرحات الان</b>
+
+                    <p class="fs-6">
+
+                        ,  وتمتع بتجربة شراء الشوكولاتة والمكسرات<br />
+                        الساخنة التي لن تنساها أبدًا
+                    </p>
+                    <div style=" font-family: 'Playpen Sans Arabic' , cursive;">
+                        <a href="https://play.google.com/store/apps/details?id=ly.farhat.app" class="btn btn-dark ">  <i class="bi bi-google-play"></i> </a>
+                        <a href="https://apps.apple.com/us/app/%D9%81%D8%B1%D8%AD%D8%A7%D8%AA-%D9%84%D9%84%D8%B4%D9%88%D9%83%D9%88%D9%84%D8%A7%D8%AA%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D9%83%D8%B3%D8%B1%D8%A7%D8%AA/id6448911750" class="btn btn-dark ">   <i class="bi bi-apple"></i> </a>
+                    </div>
+                </div>
+                <div>
+                    <img src="../Img/Phon1.jpg" class="rounded-5" style="width:150px; height:280px; " />
+                </div>
+
+            </div>
+            <!-------------------------------------------------------------------------->
+            <!-------------------------------------------------------------------------->
+            <!----------------------------- Video --------------------------------------------->
+
+            <div class="card1 fade-in-card1 fade-in-card1-js col-6 mt-5   d-none d-md-block   rounded-top-pill p-1 shadow-lg border-0  text-center" style="margin-left:100px;margin-right:70px; ;max-height:320px;  width: 20rem;">
+                <div id="carousel3" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded-top-circle ">
+                        <div class="carousel-item  active" data-bs-interval="10000">
+                            <img src="../Img/HomeVideoGIF.gif" class="d-block w-100  " />
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <!------------------------------- col text ------------------------------------------>
+
+
+            <div class="col fade-in-card1 fade-in-card1-js col-6 d-none d-md-block " style=" height:400px;  ">
+                <div id="carousel2" class="carousel slide " data-bs-ride="carousel">
+                    <div class="carousel-inner ">
+                        <div class="carousel-item" data-bs-interval="5000">
+                            <div class="mt-5 pt-4  h-25  text-end text-secondary" style="font-size:16px ;font-family: 'Playpen Sans Arabic' , cursive;">
+                                <b> منذ 2001</b>
+                                <br /> <b>فرحات</b>، اسمٌ ارتبط بالجودة والحرفية منذ عام 2001. هنا، في متجر <b>فرحات</b>،اكتشفْ معنا عروضَنا المميزةَ من <b>الشوكولاتةِ الفاخرةِ</b> والمكسراتِ الطازجةِ، نعتمد على خبرةٍ طويلةٍ في اختيار أجود المكونات وتطبيق أحدث التقنيات للحصول على منتجاتٍ فاخرةٍ تلبي أرقى الأذواق.
+
+                                <b>في متجر فرحات</b>، نُؤمنُ بأنّ الشوكولاتةَ ليستْ مجرّدَ حلوى، بل هي لغةٌ للتعبيرِ عن المشاعرِ وهديةٌ تُخلّدُ اللحظاتِ الجميلةَ،
+
+                                لذلك، نلتزمُ بأعلى معاييرِ الجودةِ في جميعِ مراحلِ تصنيعِ الشوكولاتةِ،  <b>من اختيارِ أجودِ مصنعي الشوكولاتة عبر العالم </b>إلى ابتكارِ تصاميمَ رائعةٍ لعبواتِها الفاخرةِ
+
+                                كما نحرصُ على توفيرِ مجموعةٍ واسعةٍ من المكسراتِ الطازجةِ التي تُناسبُ جميعَ الأذواقِ
+
+                                <b>في متجر فرحات</b>، ستجدُ هدايا مثاليةً لكلِّ مناسبةٍ، سواءٌ كانتْ اجتماعيةً أو رسميةً أو شخصيةً
+
+                                هدايا فرحات تُعيدُ الذكرياتِ القديمةَ وتخلقُ تقاليدَ جديدةً
+
+                                مع متجر فرحات، ستحظى بتجربةِ تسوقٍ فريدةٍ من نوعها، حيثُ نُقدّرُ  احتياجاتِكَ ونُلبي رغباتِكَ و نُقدمُ لكَ خدمةَ توصيلٍ سريعةٍ إلى بابِ بيتِكَ، ونُتيحُ لكَ إمكانيةَ الدفعِ عبرَ مختلفِ الطرقِ الإلكترونيةِ
+
+                                متجر فرحات: تنوع رائع من الشوكولاتةِ والمكسراتِ ينتظرُكَ
+                            </div>
+                        </div>
+                        <div class="carousel-item  active " data-bs-interval="2000">
+                            <div class="col  p-5 h-25 mt-5 mx-1 text-center d-flex align-items-center" style=" font-family: 'Playpen Sans Arabic' , cursive;">
+
+
+                                <div class="">
+                                    <b class="fs-1">حمل تطبيق فرحات الان</b>
+
+                                    <p class="fs-4">
+
+                                        ,  وتمتع بتجربة شراء الشوكولاتة والمكسرات<br />
+                                        الساخنة التي لن تنساها أبدًا
+                                    </p>
+                                    <div style=" font-family: 'Playpen Sans Arabic' , cursive;">
+                                        <a href="https://play.google.com/store/apps/details?id=ly.farhat.app" class="btn btn-dark ">  <i class="bi bi-google-play">Google Play</i> </a>
+                                        <a href="https://apps.apple.com/us/app/%D9%81%D8%B1%D8%AD%D8%A7%D8%AA-%D9%84%D9%84%D8%B4%D9%88%D9%83%D9%88%D9%84%D8%A7%D8%AA%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D9%83%D8%B3%D8%B1%D8%A7%D8%AA/id6448911750" class="btn btn-dark ">   <i class="bi bi-apple">App Store</i> </a>
+                                    </div>
+                                </div>
+                                <div>
+                                    <img src="../Img/Phon.jpg" class="rounded-5" style="width:150px; height:280px; " />
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <!------------------>
+
+
+        </div>
+        <!----- Row 2 ------->
+        <div class="row ms-md-5 mx-0  ">
+
+            <div class="col fade-in-card1 fade-in-card1-js col-md-6 ">
+                <div class=" mt-0">
+                    <br /> <br /> <br /> <br /> <br />
+                    <h5 class=" fs-1 text-center mb-2" style=" font-family: 'Playpen Sans Arabic' , cursive;">
+                        <b>منتجاتنا</b>
+
+                    </h5>
+                    <p class="text-secondary text-center fs-1" style=" font-family: 'Playpen Sans Arabic' , cursive;">
+                        …تُعيدُ الذكرياتِ القديمةَ
+                        <br />
+                        وتخلقُ تقاليدَ جديدةً
+                    </p>
+                    <a id="Show-link" class="btn btn-secondary d-flex justify-content-center align-items-center " href="/Html/Products.html" style=" font-family: 'Playpen Sans Arabic' , cursive;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-left-circle me-1" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd" d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-4.5-.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5z" />
+                        </svg> عرض المنتجات
+                    </a>
+                </div>
+                <div class="loading  rounded-5  " id="show-loading">
+                    <div class="fade-in-card1 fade-in-card1-js d-flex justify-content-center align-items-center">
+                        <img src="../Img/Fout.png" class="" width="100" height="100" style=" animation: scale 2s ease-in-out infinite;">
+
+                    </div>
+
+                    <div class="fade-in-card2 mb-3 fade-in-card1-js d-flex justify-content-center align-items-center " style="color: #881e1eff; font-family: 'Playpen Sans Arabic', cursive; ">
+                        <span class="">  عرض المنتجات </span>
+                    </div>
+                    <div class="fade-in-card1 fade-in-card1-js d-flex justify-content-center align-items-center gap-3" style="color: #881e1eff; font-family: 'Playpen Sans Arabic', cursive; ">
+                        <div class="spinner-border" role="status">
+
+                        </div>
+                        <span class=""> ... يرجى الأنتظار  </span>
+                    </div>
+
+
+                </div>
+            </div>
+
+
+            <!-------------------- Gif -------------------------->
+            <div class="col col-md-6 ">
+
+
+                <div id="Caro-rond2" class="card1 fade-in-card1 fade-in-card1-js rounded-top-pill  shadow-lg border-0  text-center" style="max-height:480px;  width: 2rem;">
+                    <div id="carouselProducts" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                        <div class="carousel-inner rounded-top-circle ">
+                            <div class="carousel-item  active " data-bs-interval="14000">
+                                <img src="../Img/products1.gif" class="d-block w-100  " />
+                                <div class="carousel-caption  " style="min-width: 350px;">
+
+                                    <a href="/Html/Products.html" class=" btn btn-outline-secondary  position-absolute d-block d-sm-none w-50" style=" font-family: 'Playpen Sans Arabic' , cursive;">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-left-circle me-1" viewBox="0 0 16 16">
+                                            <path fill-rule="evenodd" d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-4.5-.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5z" />
+                                        </svg> عرض المنتجات
+                                    </a>
+                                </div>
+                            </div>
+                            <!------------------------------------------------------>
+                            <div class="carousel-item " data-bs-interval="4000">
+                                <img src="/Img/t9.jpg" class="d-block w-100 " alt="Chocolate 1">
+                                <div class="carousel-caption  " style="min-width: 350px;">
+
+                                    <a href="/Html/Products.html" class=" btn btn-secondary  position-absolute d-block d-sm-none w-50" style=" font-family: 'Playpen Sans Arabic' , cursive;">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-left-circle me-1" viewBox="0 0 16 16">
+                                            <path fill-rule="evenodd" d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-4.5-.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5z" />
+                                        </svg> عرض المنتجات
+                                    </a>
+                                </div>
+                            </div>
+                            <!------------------------------------------------------>
+                            <!------------------------------------------------------>
+                            <div class="carousel-item " data-bs-interval="4000">
+                                <img src="/Img/s13.jpg" class="d-block w-100 " alt="Chocolate 1">
+                                <div class="carousel-caption  " style="min-width: 350px;">
+
+                                    <a href="/Html/Products.html" class=" btn btn-secondary  position-absolute d-block d-sm-none w-50" style=" font-family: 'Playpen Sans Arabic' , cursive;">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-left-circle me-1" viewBox="0 0 16 16">
+                                            <path fill-rule="evenodd" d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-4.5-.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5z" />
+                                        </svg> عرض المنتجات
+                                    </a>
+                                </div>
+                            </div>
+                            <!------------------------------------------------------>
+                            <!------------------------------------------------------>
+                            <div class="carousel-item " data-bs-interval="4000">
+                                <img src="/Img/s12.jpg" class="d-block w-100 " alt="Chocolate 1">
+                                <div class="carousel-caption  " style="min-width: 350px;">
+
+                                    <a href="/Html/Products.html" class=" btn btn-secondary  position-absolute d-block d-sm-none w-50" style=" font-family: 'Playpen Sans Arabic' , cursive;">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-left-circle me-1" viewBox="0 0 16 16">
+                                            <path fill-rule="evenodd" d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-4.5-.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5z" />
+                                        </svg> عرض المنتجات
+                                    </a>
+                                </div>
+                            </div>
+                            <!------------------------------------------------------>
+                            <!------------------------------------------------------>
+                            <div class="carousel-item " data-bs-interval="4000">
+                                <img src="/Img/t4.jpg" class="d-block w-100 " alt="Chocolate 1">
+                                <div class="carousel-caption  " style="min-width: 350px;">
+
+                                    <a href="/Html/Products.html" class=" btn btn-secondary  position-absolute d-block d-sm-none w-50" style=" font-family: 'Playpen Sans Arabic' , cursive;">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-left-circle me-1" viewBox="0 0 16 16">
+                                            <path fill-rule="evenodd" d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-4.5-.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5z" />
+                                        </svg> عرض المنتجات
+                                    </a>
+                                </div>
+                            </div>
+                            <!------------------------------------------------------>
+                        </div>
+                        <a class="carousel-control-prev" href="#carouselProducts" role="button" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        </a>
+                        <a class="carousel-control-next" href="#carouselProducts" role="button" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+
+        </div>
+        <!-------------------------------------------------------------------->
+        <!-- row 3 & row4 -->
+
+        <div class="row mx-0 dark-m-color">
+            <div class="row  mx-0 text-end fs-1 pe-md-5 mt-5" style=" font-family: 'Playpen Sans Arabic' , cursive;">
+                <b>لماذا متجر فرحات ؟ </b>
+            </div>
+            <div class="row mx-0 gap-4 d-flex align-items-center justify-content-center   mt-5 ">
+                <div id="whay-Farhat" class=" fade-in-card2 fade-in-card1-js card1 border-0 col-6 shadow-lg  text-center fs-3" style="">
+                    <div class="my-2 ">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="120px" viewBox="0 -960 960 960" width="120px" fill="#808080"><path d="M400-80v-80h520v80H400Zm40-120q0-81 51-141.5T620-416v-25q0-17 11.5-28.5T660-481q17 0 28.5 11.5T700-441v25q77 14 128.5 74.5T880-200H440Zm105-81h228q-19-27-48.5-43.5T660-341q-36 0-66 16.5T545-281Zm114 0ZM40-440v-440h240v58l280-78 320 100v40q0 50-35 85t-85 35h-80v24q0 25-14.5 45.5T628-541L358-440H40Zm80-80h80v-280h-80v280Zm160 0h64l232-85q11-4 17.5-13.5T600-640h-71l-117 38-24-76 125-42h247q9 0 22.5-6.5T796-742l-238-74-278 76v220Z" /></svg>
+                    </div>
+
+                    <b class="mt-4 fs-1">
+                        خدمة زبائن ممتازة
+                    </b>
+                    <br />
+                    <span class="fs-4">
+                        نسعى على مساعدتك في اختيار المنتجات التي تناسبك عبر فريق من الموظفين المحترفين
+                    </span>
+                </div>
+
+
+                <!--------->
+
+                <div id="whay-Farhat" class=" fade-in-card1 fade-in-card1-js card1 border-0 col-6 shadow-lg  text-center fs-3" style="">
+                    <div class="my-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" fill="#808080" class="bi bi-award" viewBox="0 0 16 16">
+                            <path d="M9.669.864 8 0 6.331.864l-1.858.282-.842 1.68-1.337 1.32L2.6 6l-.306 1.854 1.337 1.32.842 1.68 1.858.282L8 12l1.669-.864 1.858-.282.842-1.68 1.337-1.32L13.4 6l.306-1.854-1.337-1.32-.842-1.68zm1.196 1.193.684 1.365 1.086 1.072L12.387 6l.248 1.506-1.086 1.072-.684 1.365-1.51.229L8 10.874l-1.355-.702-1.51-.229-.684-1.365-1.086-1.072L3.614 6l-.25-1.506 1.087-1.072.684-1.365 1.51-.229L8 1.126l1.356.702z" />
+                            <path d="M4 11.794V16l4-1 4 1v-4.206l-2.018.306L8 13.126 6.018 12.1z" />
+                        </svg>
+                    </div>
+
+                    <b class="mt-4 fs-1">
+                        أفضل جودة
+                    </b>
+                    <br />
+                    <span class="fs-4">
+                        نحرص  على استخدام أجود المكونات وأحدث التقنيات لضمان أفضل جودة ممكنة للمنتجات
+                    </span>
+                </div>
+
+            </div>
+            <!-------------------------------------------------------------------------------------------------->
+            <div class="row mx-0 mb-5 gap-4  d-flex align-items-center justify-content-center   mt-5">
+
+
+                <div id="whay-Farhat" class="fade-in-card2 fade-in-card1-js  card1 border-0 col-6 shadow-lg  text-center fs-3" style="">
+                    <div class="my-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="120px" viewBox="0 -960 960 960" width="120px" fill="#808080"><path d="M856-390 570-104q-12 12-27 18t-30 6q-15 0-30-6t-27-18L103-457q-11-11-17-25.5T80-513v-287q0-33 23.5-56.5T160-880h287q16 0 31 6.5t26 17.5l352 353q12 12 17.5 27t5.5 30q0 15-5.5 29.5T856-390ZM513-160l286-286-353-354H160v286l353 354ZM260-640q25 0 42.5-17.5T320-700q0-25-17.5-42.5T260-760q-25 0-42.5 17.5T200-700q0 25 17.5 42.5T260-640Zm220 160Z" /></svg>
+                    </div>
+
+                    <b class="mt-4 fs-1">
+                        أسعار تنافسية
+                    </b>
+                    <br />
+                    <span class="fs-4">
+                        نقدم أسعاراً تنافسية وعروضاً متميزة على جميع المنتجات
+                    </span>
+                </div>
+                <!------>
+                <div id="whay-Farhat" class=" fade-in-card1 fade-in-card1-js card1 border-0 col-6 shadow-lg  text-center fs-3" style="">
+                    <div class="my-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="120px" viewBox="0 -960 960 960" width="120px" fill="#808080"><path d="M160-80v-440H80v-240h208q-5-9-6.5-19t-1.5-21q0-50 35-85t85-35q23 0 43 8.5t37 23.5q17-16 37-24t43-8q50 0 85 35t35 85q0 11-2 20.5t-6 19.5h208v240h-80v440H160Zm400-760q-17 0-28.5 11.5T520-800q0 17 11.5 28.5T560-760q17 0 28.5-11.5T600-800q0-17-11.5-28.5T560-840Zm-200 40q0 17 11.5 28.5T400-760q17 0 28.5-11.5T440-800q0-17-11.5-28.5T400-840q-17 0-28.5 11.5T360-800ZM160-680v80h280v-80H160Zm280 520v-360H240v360h200Zm80 0h200v-360H520v360Zm280-440v-80H520v80h280Z" /></svg>
+                    </div>
+
+                    <b class="mt-4 fs-1">
+                        تشكيلة متنوعة
+                    </b>
+                    <br />
+                    <span class="fs-4">
+                        نمتلك  تشكيلة متنوعة من الشوكولاتة والمكسرات الساخنة الفاخرة التي تناسب جميع الأذواق
+                    </span>
+                </div>
+                <!--------------------------------------------------------------------------------------------------------->
+
+
+
+            </div>
+        </div>
+
+        <!--------------------------------------------------------------------->
+        <!------------------------------------------------------------------------------->
+
+
+        <div class="card-container  fade-in-card1-js gap-5 pt-5 mt-5" id="cardContainer">
+
+
+            <div class="card1 border-3 rounded-top-pill p-1 shadow-lg text-center" style="border-color: #881e1e7f; width: 20rem;">
+                <div id="carousel1" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded-top-circle">
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/l1.jpg" class="d-block w-100 " alt="Chocolate 1">
+                        </div>
+                        <div class="carousel-item active" data-bs-interval="2000">
+                            <img src="/Img/l2.jpg" class="d-block w-100" alt="Chocolate 2">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/l3.jpg" class="d-block w-100" alt="Chocolate 3">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carousel1" role="button" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#carousel1" role="button" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <div class="card-body ">
+                    <h5 class="card-title "> شوكولاته فرحات اللبنانيه </h5>
+                    <p class="card-text ">بوكسات فرحات الفاخره</p>
+                    <a href="/Html/LPage.html" class="btn btn-secondary w-100"> عرض الاصناف </a>
+                </div>
+            </div>
+            <!--------------------------------------------------->
+            <div class="card1 border-3 rounded-top-pill p-1 shadow-lg text-center" style="border-color: #881e1e7f; width: 20rem;">
+                <div id="carousel2" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded-top-circle">
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/l4.jpg" class="d-block w-100 " alt="Chocolate 1">
+                        </div>
+                        <div class="carousel-item active" data-bs-interval="2000">
+                            <img src="/Img/l5.jpg" class="d-block w-100" alt="Chocolate 2">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/l7.jpg" class="d-block w-100" alt="Chocolate 3">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carousel2" role="button" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#carousel2" role="button" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <div class="card-body ">
+                    <h5 class="card-title ">farhat Chocolate Boxs</h5>
+                    <p class="card-text ">بوكسات فرحات الفاخره</p>
+                    <a href="#" class="btn btn-secondary w-100">Explore Now</a>
+                </div>
+            </div>
+            <!--------------------------------------------------->
+            <div class="card1 border-3 rounded-top-pill p-1 shadow-lg text-center" style="border-color: #881e1e7f; width: 20rem;">
+                <div id="carousel3" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded-top-circle">
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/l3.jpg" class="d-block w-100 " alt="Chocolate 1">
+                        </div>
+                        <div class="carousel-item active" data-bs-interval="2000">
+                            <img src="/Img/l4.jpg" class="d-block w-100" alt="Chocolate 2">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/l8.jpg" class="d-block w-100" alt="Chocolate 3">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carousel3" role="button" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#carousel3" role="button" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <div class="card-body ">
+                    <h5 class="card-title ">farhat Chocolate Boxs</h5>
+                    <p class="card-text ">بوكسات فرحات الفاخره</p>
+                    <a href="#" class="btn btn-secondary w-100">Explore Now</a>
+                </div>
+            </div>
+            <!--------------------------------------------------->
+            <div class="card1 border-3 rounded-top-pill p-1 shadow-lg text-center" style="border-color: #881e1e7f; width: 20rem;">
+                <div id="carousel3" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded-top-circle">
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/s1.jpg" class="d-block w-100 " alt="Chocolate 1">
+                        </div>
+                        <div class="carousel-item active" data-bs-interval="2000">
+                            <img src="/Img/s2.jpg" class="d-block w-100" alt="Chocolate 2">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/s3.jpg" class="d-block w-100" alt="Chocolate 3">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carousel3" role="button" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#carousel3" role="button" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <div class="card-body ">
+                    <h5 class="card-title ">farhat Chocolate Boxs</h5>
+                    <p class="card-text ">بوكسات فرحات الفاخره</p>
+                    <a href="#" class="btn btn-secondary w-100">Explore Now</a>
+                </div>
+            </div>
+            <!--------------------------------------------------->
+            <div class="card1 border-3 rounded-top-pill p-1 shadow-lg text-center" style="border-color: #881e1e7f; width: 20rem;">
+                <div id="carousel3" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded-top-circle">
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/s11.jpg" class="d-block w-100 " alt="Chocolate 1">
+                        </div>
+                        <div class="carousel-item active" data-bs-interval="2000">
+                            <img src="/Img/s12.jpg" class="d-block w-100" alt="Chocolate 2">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/s13.jpg" class="d-block w-100" alt="Chocolate 3">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carousel3" role="button" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#carousel3" role="button" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <div class="card-body ">
+                    <h5 class="card-title ">farhat Chocolate Boxs</h5>
+                    <p class="card-text ">بوكسات فرحات الفاخره</p>
+                    <a href="#" class="btn btn-secondary w-100">Explore Now</a>
+                </div>
+            </div>
+            <!--------------------------------------------------->
+            <div class="card1 border-3 rounded-top-pill p-1 shadow-lg text-center" style="border-color: #881e1e7f; width: 20rem;">
+                <div id="carousel3" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded-top-circle">
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box1.jpg" class="d-block w-100 " alt="Chocolate 1">
+                        </div>
+                        <div class="carousel-item active" data-bs-interval="2000">
+                            <img src="/Img/box2.jpg" class="d-block w-100" alt="Chocolate 2">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box3.jpg" class="d-block w-100" alt="Chocolate 3">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carousel3" role="button" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#carousel3" role="button" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <div class="card-body ">
+                    <h5 class="card-title ">farhat Chocolate Boxs</h5>
+                    <p class="card-text ">بوكسات فرحات الفاخره</p>
+                    <a href="#" class="btn btn-secondary w-100">Explore Now</a>
+                </div>
+            </div>
+            <!--------------------------------------------------->
+            <div class="card1 border-3 rounded-top-pill p-1 shadow-lg text-center" style="border-color: #881e1e7f; width: 20rem;">
+                <div id="carousel3" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded-top-circle">
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/boxh.jpg" class="d-block w-100 " alt="Chocolate 1">
+                        </div>
+                        <div class="carousel-item active" data-bs-interval="2000">
+                            <img src="/Img/boxh2.jpg" class="d-block w-100" alt="Chocolate 2">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/boxh3.jpg" class="d-block w-100" alt="Chocolate 3">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carousel3" role="button" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#carousel3" role="button" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <div class="card-body ">
+                    <h5 class="card-title ">farhat Chocolate Boxs</h5>
+                    <p class="card-text ">بوكسات فرحات الفاخره</p>
+                    <a href="#" class="btn btn-secondary w-100">Explore Now</a>
+                </div>
+            </div>
+            <!--------------------------------------------------->
+            <div class="card1 border-3 rounded-top-pill p-1 shadow-lg text-center" style="border-color: #881e1e7f; width: 20rem;">
+                <div id="carousel3" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded-top-circle">
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box1.jpg" class="d-block w-100 " alt="Chocolate 1">
+                        </div>
+                        <div class="carousel-item active" data-bs-interval="2000">
+                            <img src="/Img/box4.jpg" class="d-block w-100" alt="Chocolate 2">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/boxs.jpg" class="d-block w-100" alt="Chocolate 3">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carousel3" role="button" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#carousel3" role="button" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <div class="card-body ">
+                    <h5 class="card-title ">farhat Chocolate Boxs</h5>
+                    <p class="card-text ">بوكسات فرحات الفاخره</p>
+                    <a href="#" class="btn btn-secondary w-100">Explore Now</a>
+                </div>
+            </div>
+            <!--------------------------------------------------->
+            <div class="card1 border-3 rounded-top-pill p-1 shadow-lg text-center" style="border-color: #881e1e7f; width: 20rem;">
+                <div id="carousel3" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded-top-circle">
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box1.jpg" class="d-block w-100 " alt="Chocolate 1">
+                        </div>
+                        <div class="carousel-item active" data-bs-interval="2000">
+                            <img src="/Img/box2.jpg" class="d-block w-100" alt="Chocolate 2">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="/Img/box3.jpg" class="d-block w-100" alt="Chocolate 3">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carousel3" role="button" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#carousel3" role="button" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <div class="card-body ">
+                    <h5 class="card-title ">farhat Chocolate Boxs</h5>
+                    <p class="card-text ">بوكسات فرحات الفاخره</p>
+                    <a href="#" class="btn btn-secondary w-100">Explore Now</a>
+                </div>
+            </div>
+            <!--------------------------------------------------->
+        </div>
+        <!--------------------------------------------------->
+
+
+
+
+    </div>
+    <!--------------------- Footer ---------------------->
+    <!---------------------------------------------------->
+
+    <footer class="bg-dark text-white mt-0 pt-0 text-opacity-75 pb-4 bottom-0 w-100 text-center" style="font-family: 'Playpen Sans Arabic', cursive;">
+        <div class="accordion accordion-flush mb-0" style="direction: rtl;" id="accordionFlushExample">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <a class="accordion-button collapsed text-decoration-none bg-dark" style="background-color:none;" href="" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                        <span class="fs-6 fade-in-card1 fade-in-card1-js" style=" color: #c7c8db;">> روابط مهمه  </span>
+                    </a>
+                </h2>
+                <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                    <!------------------------------------------------------------------------>
+                    <div class="offcanvas-menu-item bg-dark">
+                        <a class="text-light" href="/Html/Products.html">
+                            <i class="bi bi-shop fs-3"></i>
+                            منتجاتنا
+                        </a>
+                    </div>
+                    <!------------------------------------------------------------------------>
+                    <div class="offcanvas-menu-item bg-dark">
+                        <a class="text-light" href="/Html/Home.html">
+                            <i class="bi bi-card-text fs-4"></i>
+                            من نحن
+                        </a>
+                    </div>
+                    <!------------------------------------------------------------------------>
+                    <div class="offcanvas-menu-item bg-dark">
+                        <a class="text-light" href="#">
+                            <i class="bi bi-geo-alt fs-3"></i>
+                            فروعنا
+                        </a>
+                    </div>
+                    <!------------------------------------------------------------------------>
+                    <div class="offcanvas-menu-item bg-dark">
+                        <a class="text-light" href="#">
+                            <i class="bi bi-telephone-fill fs-3"></i>
+                            اتصل بنا
+                        </a>
+                    </div>
+                    <!------------------------------------------------------------------------>
+                </div>
+            </div>
+            <!------------------------------- تواصل معنا ----------------------------------------->
+
+            <div class="accordion-item mb-4">
+                <h2 class="accordion-header border-bottom">
+                    <a class="accordion-button collapsed text-decoration-none bg-dark" href="" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseOne">
+                        <span class=" fs-6 fade-in-card1 fade-in-card1-js" style=" color: #c7c8db;">> تواصل معنا  </span>
+                    </a>
+                </h2>
+                <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                    <!------------------------------------------------------------------------>
+                    <div class="offcanvas-menu-item bg-dark">
+                        <a class="text-light" href="https://www.facebook.com/farhatstores/">
+                            <i class="bi bi-facebook fs-3"></i>
+                            Farhat/فرحات
+                        </a>
+                    </div>
+                    <!------------------------------------------------------------------------>
+                    <div class="offcanvas-menu-item bg-dark">
+                        <a class="text-light" href="https://www.instagram.com/farhat_chocolate/?hl=ar">
+                            <i class="bi bi-instagram fs-3"></i>
+                            farhat_chocolate
+                        </a>
+                    </div>
+                    <!------------------------------------------------------------------------>
+                    <div class="offcanvas-menu-item bg-dark ">
+                        <a class="text-light" href="https://www.instagram.com/farhat_chocolate/?hl=ar">
+                            <i class="bi bi-whatsapp fs-3"></i>
+                            +99879550
+                        </a>
+                    </div>
+                    <!------------------------------------------------------------------------>
+                    <div class="offcanvas-menu-item bg-dark">
+                        <a class="text-light" href="#">
+                            <i class="bi bi-telephone-fill fs-3"></i>
+                            اتصل بنا
+                        </a>
+                    </div>
+                    <!------------------------------------------------------------------------>
+                </div>
+            </div>
+
+        </div>
+
+
+        <small class="fade-in-card1 fade-in-card1-js"> 2025&copy; جميع الحقوق محفوظة</small>
+    </footer>
+    <!---------------------------------------------------->
+
+
+
+
+    <script>
+        document.getElementById('Show-link').addEventListener('click', function (event) {
+            event.preventDefault(); // منع الانتقال الفوري للرابط
+            document.getElementById('show-loading').style.display = 'block'; // إظهار علامة التحميل
+            setTimeout(() => {
+                window.location.href = this.href; // الانتقال إلى الرابط بعد فترة
+            }, 2000); // تغيير القيمة حسب الوقت المطلوب (2000 ملي ثانية = 2 ثانية)
+        });
+    </script>
+
+
+
+
+
+
+
+    <!------------------------- bootstrap.js & jquery.js ---------------------------------->
+    <script src="../JavaScript/JavaScript.js"></script>
+    <script src="../Lip/bootstrap-5.3.7-dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="Lip/jquery/jquery.js"></script>
+</body>
+</html>
